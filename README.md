@@ -1,158 +1,162 @@
-::: {align="center"}
+
+<div align="center">
+
 # Rishi Sharma
 
-### Salesforce Developer \| Backend Integrations \| AI Automation
+### Salesforce Developer | Backend Integrations | AI Automation
 
-Building reliable systems that connect Salesforce, backend services,
-telephony platforms, and AI-powered applications.
+**Building integrations that connect Salesforce with telephony, email, and AI-powered workflows.**
 
-[LinkedIn](https://www.linkedin.com/in/rishi-sharma-51024a334/) ·
-[Email](mailto:rdsharma841@gmail.com) ·
-[LeetCode](https://leetcode.com/u/RIshi_sharma7/) ·
-[HackerRank](https://www.hackerrank.com/2101640100215_cs) ·
-[GitHub](https://github.com/rdsharma10)
-:::About
-I'm a Salesforce Developer at HIC Global Solutions, focused on CRM
-automation, backend integrations, and AI-powered applications.
+<p>
+  <a href="https://www.linkedin.com/in/rishi-sharma-51024a334/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:rdsharma841@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/rdsharma10">
+    <img src="https://img.shields.io/badge/GitHub-Profile-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://leetcode.com/u/RIshi_sharma7/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode">
+  </a>
+</p>
 
-My work involves connecting Salesforce with communication platforms,
-email services, cloud infrastructure, and AI models to build practical
-business workflows.
-- Salesforce development with Apex, Lightning Web Components, SOQL,
-  and Flow.
-- Backend services and integrations using Node.js and Express.
-- Event-driven processing with Gmail API and Google Cloud Pub/Sub.
-- AI-assisted email analysis and lead qualification using Google
-  Gemini.
-- Telephony and communication workflows using Twilio.
-Certification: Salesforce Certified Platform Developer I.
-Selected Engineering Projects
-<details open>
-<summary>
-<strong>{=html}01. AI-Powered Email Intelligence
-Pipeline`</strong>`{=html}
-</summary>
-Node.js · Gmail API · Google Cloud Pub/Sub · Gemini · Salesforce Apex
-REST
+</div>
 
-An event-driven email processing system that analyzes incoming messages
-and turns relevant emails into actionable Salesforce leads.
+---
 
-Workflow
-Gmail Inbox
-    |
-    v
-Gmail API / Watch
-    |
-    v
-Google Cloud Pub/Sub
-    |
-    v
-Node.js Processing Service
-    |
-    v
-Google Gemini
-    |
-    +---- Intent Detection
-    +---- Email Summary
-    +---- Lead Scoring
-    +---- Priority Classification
-    |
-    v
-Salesforce Apex REST
-    |
-    v
-Lead Creation & Routing
-Implementation details - Processes 500+ emails per day. - Uses
-Pub/Sub push notifications to trigger processing. - Uses Gemini for
-email summarization, intent detection, and lead qualification. -
-Implements Message-ID deduplication and per-user locking. - Uses
-sequential processing to manage concurrent operations.
-</details>
-<details>
-<summary>
-<strong>{=html}02. Salesforce Telephony Integration`</strong>`{=html}
-</summary>
-Salesforce · Apex · Lightning Web Components · Twilio · Open CTI
+## About Me
 
-A Salesforce-integrated telephony solution for managing inbound and
-outbound communication.
+I'm a Salesforce Developer at **HIC Global Solutions**, focused on building scalable CRM solutions, backend integrations, and automation workflows.
 
-Key implementations - Browser-based softphone in the Salesforce
-Lightning Utility Bar. - Token refresh and automatic re-registration. -
-Caller identification across Contacts and Leads. - Call routing and
-screen-pop functionality. - Warm transfer and DTMF keypad. - Call notes,
-SMS tracking, and missed-call automation. - Automatic Salesforce Task
-and notification creation.
-</details>
-<details>
-<summary>
-<strong>{=html}03. Forms Made Easy --- Salesforce Form
-Builder`</strong>`{=html}
-</summary>
-Salesforce · Apex · Lightning Web Components · SOQL
+- Salesforce Certified Platform Developer I.
+- Experience developing Apex classes, Lightning Web Components, and Salesforce Flows.
+- Building backend integrations using Node.js, Express.js, and REST APIs.
+- Working with Twilio, Gmail API, Google Pub/Sub, and Google Gemini.
+- Interested in backend engineering, system integration, and AI-powered automation.
 
-A Salesforce-native multi-page form builder with configurable fields and
-post-submission automation.
+---
 
-Key implementations - Lookup, Record Type, and Signature field
-types. - Drag-and-drop page reordering. - Delayed automation actions and
-save confirmations. - Thank You page preview. - Delete confirmations.
-</details>
-<details>
-<summary>
-<strong>{=html}04. Salesforce Maps Installer
-Scheduling`</strong>`{=html}
-</summary>
-Salesforce Maps · Screen Flow · Flow Builder · Apex
+## Technical Skills
 
-Reworked installer assignment for Sub-Job scheduling.
+| Category | Technologies |
+|---|---|
+| Salesforce | Apex, LWC, Aura, SOQL, SOSL, Flows, Platform Events |
+| Backend | Node.js, Express.js, REST APIs, Webhooks |
+| Integrations | Twilio, Gmail API, Google Pub/Sub, OAuth, JWT |
+| AI & Cloud | Google Gemini, GCP, DigitalOcean |
+| Frontend | JavaScript, React.js, HTML, CSS |
+| Databases | MySQL, MongoDB, Oracle |
+| Tools | Git, GitHub, Postman, PM2 |
 
-Key implementations - Identified an Event lookup resolving to the
-Parent Job instead of the Sub-Job. - Rebuilt the assignment process
-using a Screen Flow launched from the Sub-Job record. - Enabled
-schedulers to select crews and team members per Sub-Job.
-</details>
-Technical Skills
-  Domain                              Technologies
-  Salesforce Development              Apex, Lightning Web Components,
-SOQL, SOSL, Flow Builder
+---
 
-  Salesforce Platforms                Service Cloud, Experience Cloud,
-Salesforce Maps, Open CTI
+## Featured Projects
 
-  Backend                             Node.js, Express.js, REST APIs
+### 01. AI Email Intelligence Pipeline
 
-  Integrations                        REST, SOAP, OAuth 2.0, JWT,
-Webhooks, Platform Events
+**Gmail API · Google Pub/Sub · Node.js · Gemini · Salesforce Apex REST**
 
-  Messaging & Telephony               Gmail API, Google Pub/Sub, Twilio
+An automated email intelligence pipeline that processes incoming emails and sends structured insights to Salesforce.
 
-  AI & Machine Learning               Google Gemini, TensorFlow, OpenCV
+- Monitors Gmail inboxes using Gmail Watch and Google Pub/Sub.
+- Uses Gemini for email summarization, intent detection, lead scoring, and priority classification.
+- Integrates with Salesforce through an Apex REST endpoint.
+- Implements Message-ID deduplication and per-user processing locks.
+- Supports sequential email processing to improve reliability.
 
-  Cloud                               Google Cloud Platform, DigitalOcean
+**Reported processing volume:** 500+ emails per day.
 
-  Frontend                            JavaScript, React, HTML5, CSS3
+---
 
-  Databases                           MySQL, MongoDB, Oracle
-Tools                               Git, GitHub, VS Code, Postman, PM2
-Engineering & Problem Solving
-- 400+ problems solved on LeetCode.
-- 5-Star HackerRank coder.
-- Strong interest in data structures, algorithms, backend engineering,
-  and system integrations.
-LeetCode Profile · HackerRank
-Profile
-Certifications
-- Salesforce Certified Platform Developer I --- Salesforce
-- React Basics --- Coursera
-- The Complete 2022 Web Development Bootcamp --- Udemy
-Contact
-I'm interested in Salesforce engineering, backend development, system
-integrations, and AI-driven applications.
-- Email: rdsharma841@gmail.com
-- LinkedIn: Connect with
-  me
-::: {align="center"}
-*Building practical software. Solving real engineering problems.*
-:::
+### 02. Salesforce Telephony Integration
+
+**Salesforce · Twilio · Apex · LWC · Open CTI**
+
+An integrated telephony solution that connects Twilio calling functionality with Salesforce CRM.
+
+- Built a softphone experience inside the Salesforce Utility Bar.
+- Matches incoming caller numbers with Salesforce Contacts and Leads.
+- Implements inbound and outbound call handling.
+- Supports call routing, screen pop, DTMF, and warm transfer.
+- Tracks call notes and SMS activity.
+- Automates missed-call Tasks and notifications.
+
+---
+
+### 03. Forms Made Easy
+
+**Salesforce · LWC · Apex · Screen Flows**
+
+A configurable form-building solution for creating and managing multi-page Salesforce forms.
+
+- Built dynamic form fields, including Lookup, Record Type, and Signature.
+- Implemented drag-and-drop page ordering.
+- Added delayed automation actions.
+- Developed Thank You page previews.
+- Added save and delete confirmation workflows.
+
+---
+
+### 04. Salesforce Maps – Installer Scheduling
+
+**Salesforce · Apex · Screen Flow · Events**
+
+Improved installer scheduling and assignment workflows in Salesforce Maps.
+
+- Fixed Event lookup behavior to resolve the correct Parent Job and Sub-Job.
+- Rebuilt assignment functionality using a Screen Flow launched from Sub-Jobs.
+- Enabled schedulers to select crews and individual team members.
+- Improved the scheduling workflow for installation operations.
+
+---
+
+## Professional Highlights
+
+<div align="center">
+
+| Achievement | Result |
+|---|---:|
+| LeetCode Problems Solved | **400+** |
+| HackerRank | **5-Star Coder** |
+| Salesforce Certification | **Platform Developer I** |
+
+</div>
+
+---
+
+## Certifications
+
+- Salesforce Certified Platform Developer I
+- React Basics – Coursera
+- The Complete 2022 Web Development Bootcamp – Udemy
+
+---
+
+## Currently Interested In
+
+- Advanced Salesforce Development
+- Backend Engineering with Node.js
+- Distributed Systems and API Integrations
+- AI-powered CRM Automation
+- System Design and Problem Solving
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+**Open to learning, collaboration, and interesting engineering opportunities.**
+
+<a href="mailto:rdsharma841@gmail.com">rdsharma841@gmail.com</a>
+
+<p>
+  <a href="https://github.com/rdsharma10">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/rishi-sharma-51024a334/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/RIshi_sharma7/">LeetCode</a> ·
+  <a href="https://www.hackerrank.com/2101640100215_cs">HackerRank</a>
+</p>
+
+</div>
