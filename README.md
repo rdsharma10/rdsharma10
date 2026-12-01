@@ -3,99 +3,142 @@
 
 # Rishi Sharma
 
-**Salesforce Certified Platform Developer I | Node.js Integrations | AI-Powered CRM Automation**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Salesforce+Developer;Node.js+%26+API+Integrations;AI-Powered+CRM+Automation;Building+Scalable+Software+Solutions" alt="Typing SVG" />
 
-I build the layer between Salesforce and the outside world: telephony, email, and AI, wired into CRM workflows that run in real time.
+**Salesforce Certified Platform Developer I**
 
 [LinkedIn](https://www.linkedin.com/in/rishi-sharma-51024a334/) • [Email](mailto:rdsharma841@gmail.com) • [LeetCode](https://leetcode.com/u/RIshi_sharma7/) • [HackerRank](https://www.hackerrank.com/2101640100215_cs)
+
+<img src="https://komarev.com/ghpvc/?username=rdsharma10&style=flat-square&color=blue" alt="Profile Views" />
 
 </div>
 
 ---
 
-## About
+## Navigation
 
-Salesforce developer at HIC Global Solutions, focused on integrations and automation. My day-to-day work spans Apex, Lightning Web Components, Flow, and Node.js services that connect Salesforce to third-party APIs such as Twilio, Gmail, and Google Gemini.
-
-- Building AI-driven lead intelligence, telephony, and form-automation tools on top of Salesforce
-- Exploring Google Cloud Platform and advanced Lightning Web Component patterns
-- Open to conversations about Apex, LWC, REST integrations, and applying AI to CRM workflows
+<p align="center">
+<a href="#about">About</a> •
+<a href="#featured-projects">Projects</a> •
+<a href="#technical-stack">Tech Stack</a> •
+<a href="#github-analytics">GitHub Analytics</a> •
+<a href="#certifications">Certifications</a> •
+<a href="#contact">Contact</a>
+</p>
 
 ---
 
-## Featured Work
+## About
 
-### AI Email Intelligence Pipeline
+Salesforce Developer at HIC Global Solutions, specializing in CRM automation, backend integrations, and AI-powered solutions.
 
-Real-time lead qualification from inbound email, running at 500+ emails per day.
+I work across Salesforce and external technologies to build systems that connect telephony, email, cloud services, and AI with real-time CRM workflows.
 
-- Gmail Pub/Sub push notifications trigger a Node.js service
-- Google Gemini summarizes each message, detects intent, scores the lead, and tags priority
-- Qualified leads are created and routed in Salesforce through a custom Apex REST endpoint
-- Duplicate protection with Message-ID deduplication, per-user locking, and a sequential queue
+- Building AI-driven lead intelligence and automation.
+- Developing Salesforce integrations using Apex, Node.js and REST APIs.
+- Working with Twilio, Gmail API, Google Pub/Sub and Gemini.
+- Exploring scalable backend architectures and cloud technologies.
 
-`Node.js` `Express` `Gmail API` `Google Pub/Sub` `Google Gemini` `Apex REST` `jsforce`
+---
 
-### Twilio and Salesforce Telephony Layer
+## Featured Projects
 
-Browser softphone, call routing, and SMS tracking inside Salesforce.
+<details open>
+<summary><b>01. AI Email Intelligence Pipeline</b></summary>
 
-- Open CTI softphone in the Lightning Utility Bar with token refresh and automatic re-registration
-- Caller matching across Contacts and Leads, round-robin routing, and automatic Task and notification creation
-- Screen pop, warm transfer, DTMF keypad, and call notes
-- SMS tracking tied to Salesforce records, with a custom LWC for call and message activity
+**Real-time lead qualification from inbound emails — 500+ emails per day.**
 
-`Twilio` `Apex` `Lightning Web Components` `Open CTI` `TwiML` `PM2` `DigitalOcean`
+- Gmail Pub/Sub notifications trigger a Node.js service.
+- Gemini analyzes emails, detects intent and scores leads.
+- Qualified leads are created and routed in Salesforce through Apex REST.
+- Message-ID deduplication, per-user locking and sequential processing.
 
-### Forms Made Easy (Salesforce Form Builder)
+`Node.js` `Express` `Gmail API` `Google Pub/Sub` `Gemini` `Apex REST`
 
-Salesforce-native multi-page form builder with post-submission automation.
+</details>
 
-- Lookup, Record Type, and Signature field types
-- Automation previews with a "wait, then run" delayed action and save confirmations
-- Drag-and-drop page reordering, Thank You page preview, and delete confirmations
+<details>
+<summary><b>02. Twilio + Salesforce Telephony</b></summary>
+
+**Browser-based calling and automated call management inside Salesforce.**
+
+- Open CTI softphone in the Lightning Utility Bar.
+- Caller matching across Leads and Contacts.
+- Call routing, screen pop and warm transfer.
+- DTMF keypad, call notes and SMS tracking.
+- Automatic Task and notification creation.
+
+`Twilio` `Apex` `LWC` `Open CTI` `TwiML` `PM2`
+
+</details>
+
+<details>
+<summary><b>03. Forms Made Easy – Salesforce Form Builder</b></summary>
+
+**Salesforce-native multi-page form builder.**
+
+- Lookup, Record Type and Signature fields.
+- Delayed automation actions and save confirmations.
+- Drag-and-drop page reordering.
+- Thank You page preview and delete confirmations.
 
 `Apex` `Lightning Web Components` `SOQL`
 
-### Salesforce Maps Installer Scheduling
+</details>
 
-Fixed and rebuilt installer assignment in a Maps-based scheduling flow.
+<details>
+<summary><b>04. Salesforce Maps Installer Scheduling</b></summary>
 
-- Traced the sync failure to an Event lookup resolving to the Parent Job instead of the Sub-Job
-- Rebuilt installer assignment as a screen flow launched from the Sub-Job record
-- Schedulers now select crews and members per Sub-Job from a single screen
+**Rebuilt installer assignment for Sub-Job scheduling.**
+
+- Identified and fixed an incorrect Event lookup.
+- Rebuilt assignment using a Screen Flow.
+- Enabled schedulers to select crews and team members per Sub-Job.
 
 `Salesforce Maps` `Screen Flow` `Flow Builder` `Apex`
+
+</details>
 
 ---
 
 ## Technical Stack
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| **Salesforce** | Apex, Lightning Web Components, Flow Builder, Screen Flows, Salesforce Maps, SOQL / SOSL, Service Cloud, Experience Cloud, Open CTI |
-| **Integration** | REST and SOAP APIs, Named Credentials, OAuth 2.0, JWT, Webhooks, Platform Events |
-| **Backend** | Node.js, Express.js, REST APIs, Twilio, PM2 |
-| **Cloud** | Google Cloud Platform, DigitalOcean |
-| **AI** | Google Gemini, applied machine learning |
-| **Frontend** | JavaScript, React, HTML5, CSS3 |
-| **Databases** | MySQL, MongoDB, Oracle |
-| **Tooling** | Git, GitHub, VS Code, Postman |
+| Salesforce | Apex, LWC, Flow Builder, SOQL, SOSL, Service Cloud, Open CTI |
+| Integration | REST, SOAP, OAuth 2.0, JWT, Webhooks, Platform Events |
+| Backend | Node.js, Express.js, Twilio |
+| Cloud | Google Cloud Platform, DigitalOcean |
+| AI | Google Gemini, Machine Learning |
+| Frontend | JavaScript, React, HTML5, CSS3 |
+| Database | MySQL, MongoDB, Oracle |
+| Tools | Git, GitHub, VS Code, Postman |
 
 <div align="center">
 
-![Salesforce](https://img.shields.io/badge/Salesforce-1F2937?style=flat-square&logo=salesforce&logoColor=00A1E0)
-![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-1F2937?style=flat-square&logo=twilio&logoColor=F22F46)
-![Gemini](https://img.shields.io/badge/Gemini-1F2937?style=flat-square&logo=googlegemini&logoColor=8E75B2)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-1F2937?style=flat-square&logo=googlecloud&logoColor=4285F4)
-![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=4479A1)
-![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=47A248)
-![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
-![Postman](https://img.shields.io/badge/Postman-1F2937?style=flat-square&logo=postman&logoColor=FF6C37)
+![Salesforce](https://img.shields.io/badge/Salesforce-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=rdsharma10&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rdsharma10&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rdsharma10&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -103,24 +146,24 @@ Fixed and rebuilt installer assignment in a Maps-based scheduling flow.
 
 ## Certifications
 
-- Salesforce Certified Platform Developer I (Salesforce)
-- React Basics (Coursera)
-- The Complete 2022 Web Development Bootcamp (Udemy)
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rdsharma10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdsharma10&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-
-</div>
+- Salesforce Certified Platform Developer I
+- React Basics – Coursera
+- The Complete 2022 Web Development Bootcamp – Udemy
 
 ---
 
 ## Contact
 
-For collaboration or opportunities, reach me at [rdsharma841@gmail.com](mailto:rdsharma841@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/rishi-sharma-51024a334/).
+I'm interested in Salesforce development, backend engineering, integrations and AI-powered applications.
+
+- **Email:** [rdsharma841@gmail.com](mailto:rdsharma841@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/rishi-sharma-51024a334/)
+- **GitHub:** [rdsharma10](https://github.com/rdsharma10)
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:2563EB&height=100&section=footer" width="100%" />
+
+</div>
