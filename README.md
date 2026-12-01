@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Rishi Sharma
@@ -6,12 +7,7 @@
 
 I build the layer between Salesforce and the outside world: telephony, email, and AI, wired into CRM workflows that run in real time.
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishi-sharma-51024a334/)
-[![Email](https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:rdsharma841@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1F2937?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/RIshi_sharma7/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-1F2937?style=flat-square&logo=hackerrank&logoColor=2EC866)](https://www.hackerrank.com/2101640100215_cs)
+[LinkedIn](https://www.linkedin.com/in/rishi-sharma-51024a334/) • [Email](mailto:rdsharma841@gmail.com) • [LeetCode](https://leetcode.com/u/RIshi_sharma7/) • [HackerRank](https://www.hackerrank.com/2101640100215_cs)
 
 </div>
 
@@ -76,7 +72,7 @@ Fixed and rebuilt installer assignment in a Maps-based scheduling flow.
 ## Technical Stack
 
 | Area | Technologies |
-|------|--------------|
+|---|---|
 | **Salesforce** | Apex, Lightning Web Components, Flow Builder, Screen Flows, Salesforce Maps, SOQL / SOSL, Service Cloud, Experience Cloud, Open CTI |
 | **Integration** | REST and SOAP APIs, Named Credentials, OAuth 2.0, JWT, Webhooks, Platform Events |
 | **Backend** | Node.js, Express.js, REST APIs, Twilio, PM2 |
@@ -117,8 +113,9 @@ Fixed and rebuilt installer assignment in a Maps-based scheduling flow.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rdsharma10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdsharma10&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rdsharma10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdsharma10&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
 
 </div>
 
